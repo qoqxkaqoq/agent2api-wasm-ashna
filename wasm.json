@@ -1,0 +1,30 @@
+{
+  "abi": 1,
+  "verified": false,
+  "requires": [
+    "http.v1",
+    "http.timeout.v1",
+    "resources.v1",
+    "resources.fetch-public.v1",
+    "resources.inbound-images.v1",
+    "accounts.cas.v1",
+    "accounts.identity.v1",
+    "clock.v1",
+    "random.v1",
+    "locks.v1",
+    "catalog.v1",
+    "catalog.accounts.v1",
+    "chat.stream.v1",
+    "login.forms.v1",
+    "errors.v1",
+    "settings.v1",
+    "settings.schema.v1"
+  ],
+  "origins": [
+    "https://app.ashna.ai",
+    "https://api.ashna.ai",
+    "https://ashna-public-upload-artifacts.s3.ap-south-1.amazonaws.com"
+  ],
+  "memory_mib": 128,
+  "concurrency": 2
+}

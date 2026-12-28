@@ -1,0 +1,23 @@
+{
+  "id": "agent2api-wasm-ashna",
+  "name": "AshnaAI",
+  "description": "通过 ashna-web Cookie 接入 AshnaAI 免费套餐模型：按账号套餐过滤模型目录、流式对话、图片上传、联网搜索开关、Cookie 自动滑动续期与网关文本工具模拟。",
+  "version": "0.1.0",
+  "protocol": 1,
+  "license": "MIT",
+  "provider_category": "web",
+  "min_app_version": "3.7.6",
+  "providers": [
+    {
+      "id": "ashna",
+      "label": "AshnaAI",
+      "order": 10,
+      "default_enabled": true
+    }
+  ],
+  "entry": {
+    "wasm32-unknown-unknown": "ashna.wasm"
+  },
+  "icons": "assets",
+  "homepage": "https://app.ashna.ai"
+}

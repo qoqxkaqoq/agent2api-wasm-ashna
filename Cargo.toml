@@ -1,0 +1,23 @@
+[package]
+name = "agent2api-wasm-ashna"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "AshnaAI web provider plugin for Agent2API (WASM, no WASI)"
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+agent2api-wasm-sdk = { git = "https://github.com/ProvidersPlugin/Agent2Providers", rev = "5f4daaf81afe335fd138f764ecd3381ee8e5e04b" }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+base64 = "0.22"
+sha2 = "0.10"
+
+[profile.release]
+opt-level = "s"
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true

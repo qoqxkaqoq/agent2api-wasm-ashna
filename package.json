@@ -1,0 +1,11 @@
+{
+  "name": "agent2api-wasm-ashna",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "AshnaAI web provider plugin for Agent2API (Rust WASM, zero npm runtime deps)",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "verify": "node scripts/verify.mjs"
+  }
+}
